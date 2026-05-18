@@ -29,7 +29,7 @@ const NavBar = () => {
 
 function App() {
     return (
-        <BrowserRouter>
+        <BrowserRouter basename='/testDelete'>
             <AuthProvider>
                 <NavBar />
                 <Routes>
